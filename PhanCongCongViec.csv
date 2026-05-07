@@ -1,0 +1,5 @@
+Thành Viên,Vai Trò,Khu Vực Làm Việc,Nhiệm Vụ Chi Tiết,Trạng Thái,Ghi Chú
+Thành viên 1 (Leader),Team Leader,Forms/frmMain.cs,"1. Quản lý Git. 2. Code menu chuyển trang. 3. Code Dashboard.",Đang làm,Xong khung cơ bản
+Thành viên 2,Dev - Hội Viên,UserControls/Members/,"1. Kéo thả form. 2. Code Thêm/Sửa/Xóa khách hàng bằng SQL.",Chưa bắt đầu,
+Thành viên 3,Dev - Gói Tập,UserControls/Services/,"1. Kéo thả form. 2. Code Thêm/Sửa/Xóa gói dịch vụ gym bằng SQL.",Chưa bắt đầu,
+Thành viên 4,Dev - Tài Chính,UserControls/Finance/,"1. Làm tính năng đăng ký gói. 2. Xử lý thanh toán. 3. Xem lịch sử.",Chưa bắt đầu,

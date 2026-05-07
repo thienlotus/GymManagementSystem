@@ -16,7 +16,9 @@ namespace GymManagementSystem
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            Application.Run(new frmMain());
+
+            // Đã sửa frmMain() thành Forms.frmLogin() để chạy form Đăng nhập trước
+            Application.Run(new Forms.frmLogin());
         }
     }
 }
